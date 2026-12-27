@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #E84E0F;
+  --color-brand-dark: #C93E07;
+  --color-ink: #121212;
+  --color-surface: #F2F3F5;
+  --color-surface-dark: #191A1C;
+  --color-line: #D4D6DA;
+  --color-line-dark: #2E3034;
+  --color-muted: #6E7278;
+  --font-sans: "Vazirmatn", "Yekan Bakh FaNum", "Yekan Bakh", Tahoma, sans-serif;
+  --font-en: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #E2E4E8;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #F2F3F5;
+    color: #121212;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-en {
+    font-family: var(--font-en);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #E84E0F;
+    outline-offset: 2px;
+  }
+}
+
+.orange-slant {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 14% 100%);
+}
+
+@media (max-width: 1023px) {
+  .orange-slant {
+    clip-path: none;
+  }
+}
+
+.acc-content {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.acc-item[data-open="true"] .acc-content {
+  grid-template-rows: 1fr;
+}
+
+.acc-inner {
+  overflow: hidden;
+}
+
+.acc-icon {
+  transition: transform 0.22s ease;
+}
+
+.acc-item[data-open="true"] .acc-icon {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "ماهور | فروشگاه آنلاین اشیای دست‌ساز خانه",
+  "description": "کلکسیون منتخب ظروف سرامیکی، روشنایی، شمع‌های دست‌ساز و منسوجات کتان ارگانیک با طراحی مینیمال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
